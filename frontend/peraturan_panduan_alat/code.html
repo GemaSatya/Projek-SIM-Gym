@@ -1,0 +1,1045 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peraturan &amp; Panduan Alat — SIM Dewa Gym</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#EA580C',
+        'status-active': '#15803D',
+        'on-status-active': '#FFFFFF',
+        'status-active-container': '#DCFCE7',
+        'on-status-active-container': '#14532D',
+        'status-warning': '#92400E',
+        'on-status-warning': '#FFFFFF',
+        'status-warning-container': '#FEF3C7',
+        'on-status-warning-container': '#78350F',
+        'status-expired': '#B91C1C',
+        'on-status-expired': '#FFFFFF',
+        'status-expired-container': '#FEE2E2',
+        'on-status-expired-container': '#7F1D1D',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD651E',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B7C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#F66018',
+        'dark-on-secondary-container': '#320C00',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#2151DA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="w-full lg:w-[260px] shrink-0 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-lg lg:min-h-[1024px]" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm px-gutter-sm pt-gutter-xs">
+          <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fitness_center</span>
+          </div>
+          <div>
+            <p class="font-headline text-title-md text-light-on-surface leading-tight">DEWA GYM</p>
+            <p class="font-label text-label-md text-light-on-surface-variant">SIM Operasional</p>
+          </div>
+        </div>
+        <nav aria-label="Navigasi utama" class="flex flex-col gap-gutter-xs">
+          <a href="../cek_status_anggota/code.html" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-md rounded-full text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">qr_code_scanner</span>
+            <span>Cek Status</span>
+          </a>
+          <a href="../pendaftaran_anggota_baru/code.html" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-md rounded-full text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+            <span>Daftar Baru</span>
+          </a>
+          <a href="../daftar_detail_anggota/code.html" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-md rounded-full text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+            <span>Data Anggota</span>
+          </a>
+          <a href="../riwayat_bukti_pembayaran/code.html" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-md rounded-full text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            <span>Pembayaran</span>
+          </a>
+          <a href="../peraturan_panduan_alat/code.html" aria-current="page" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span>Peraturan &amp; Alat</span>
+          </a>
+        </nav>
+      </div>
+      <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between px-gutter-sm">
+        <div>
+          <p data-auth-user class="font-label text-label-lg text-light-on-surface">Budi (Petugas)</p>
+          <p data-auth-role class="font-body text-label-md text-light-on-surface-variant">Peran: Petugas</p>
+        </div>
+        <a href="../login_sim_dewa_gym/code.html" data-auth-logout aria-label="Keluar" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Peraturan &amp; Panduan Alat</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tata tertib gym, pencatatan pelanggaran oleh petugas, dan langkah penggunaan alat.</p>
+        </div>
+        <a href="../panduan_publik_gym_tanpa_login/code.html" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tv</span>
+          <span>Lihat Tampilan Publik</span>
+        </a>
+      </header>
+
+      <main class="p-gutter-lg max-w-6xl w-full flex flex-col gap-gutter-xl">
+        <aside class="rounded-lg border border-light-error/30 bg-light-error-container px-gutter-lg py-gutter-md text-light-on-error-container" role="note">
+          <strong>Aturan utama:</strong> Dilarang memakai sandal di dalam area gym.
+        </aside>
+
+        <!-- Peraturan & Catat Pelanggaran -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-light-on-surface">Peraturan Gym</h2>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low font-label text-label-md text-light-on-surface-variant">Kelola: Pemilik</span>
+            </div>
+            <ol id="rules-list" class="flex flex-col gap-gutter-sm list-decimal list-inside text-body-lg text-light-on-surface"></ol>
+            <form id="rule-form" data-owner-only class="hidden flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <h3 id="rule-form-title" class="font-title text-title-md">Tambah peraturan</h3>
+              <input id="rule-id" type="hidden">
+              <label for="rule-text" class="font-label text-label-md">Isi peraturan</label>
+              <textarea id="rule-text" required maxlength="1000" rows="3" class="px-gutter-md py-gutter-sm rounded-md border border-light-outline-variant text-body-md"></textarea>
+              <label for="rule-status" class="font-label text-label-md">Status</label>
+              <select id="rule-status" class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md">
+                <option value="aktif">Aktif</option>
+                <option value="nonaktif">Nonaktif</option>
+              </select>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <button type="submit" class="min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Simpan Peraturan</button>
+                <button id="rule-cancel" type="button" class="hidden min-h-[44px] px-gutter-lg rounded-full border border-light-outline-variant font-label text-label-lg">Batal Ubah</button>
+              </div>
+              <p id="rule-feedback" class="hidden text-body-md" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface">Catat Pelanggaran</h2>
+            <form id="viol-form" class="flex flex-col gap-gutter-sm">
+              <select id="viol-anggota" required class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md"></select>
+              <select id="viol-rule" required class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md"></select>
+              <input id="viol-note" type="text" maxlength="1000" placeholder="Catatan singkat petugas (opsional)..." class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md">
+              <button type="submit" class="min-h-[44px] px-gutter-lg rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg cursor-pointer">Simpan Pelanggaran</button>
+            </form>
+            <p id="viol-feedback" class="hidden text-body-md" aria-live="polite"></p>
+            <div id="viol-history" class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-xs text-body-md text-light-on-surface-variant"></div>
+          </article>
+        </section>
+
+        <!-- Panduan Penggunaan Alat -->
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Panduan Penggunaan Alat</h2>
+            <input id="alat-search" type="search" placeholder="Cari alat (mis. Leg Press)..." class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-body-md min-w-[260px]">
+          </div>
+          <div id="alat-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md"></div>
+          <article data-owner-only class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Kelola Panduan Alat</h2>
+            <div id="alat-admin-list" class="flex flex-col gap-gutter-sm"></div>
+            <form id="alat-form" class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+              <h3 id="alat-form-title" class="font-title text-title-md">Tambah panduan alat</h3>
+              <input id="alat-id" type="hidden">
+              <label for="alat-name" class="font-label text-label-md">Nama alat</label>
+              <input id="alat-name" required maxlength="100" class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md">
+              <label for="alat-target" class="font-label text-label-md">Otot target</label>
+              <input id="alat-target" required maxlength="100" class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md">
+              <label for="alat-steps" class="font-label text-label-md">Langkah penggunaan (satu langkah per baris)</label>
+              <textarea id="alat-steps" required rows="4" class="px-gutter-md py-gutter-sm rounded-md border border-light-outline-variant text-body-md"></textarea>
+              <label for="alat-status" class="font-label text-label-md">Status</label>
+              <select id="alat-status" class="min-h-[44px] px-gutter-md rounded-md border border-light-outline-variant text-body-md">
+                <option value="aktif">Aktif</option>
+                <option value="nonaktif">Nonaktif</option>
+              </select>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <button type="submit" class="min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Simpan Panduan</button>
+                <button id="alat-cancel" type="button" class="hidden min-h-[44px] px-gutter-lg rounded-full border border-light-outline-variant font-label text-label-lg">Batal Ubah</button>
+              </div>
+              <p id="alat-feedback" class="hidden text-body-md" aria-live="polite"></p>
+            </form>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>/**
+ * Aturan Bisnis Murni — SIM Dewa Gym (AB1 - AB6)
+ * Dapat dijalankan di browser (tanpa module bundler) maupun di Node.js untuk pengujian.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.SIM_ATURAN = factory();
+  }
+}(typeof self !== 'undefined' ? self : this, function () {
+  /**
+   * Parse tanggal YYYY-MM-DD menjadi objek Date lokal (tanpa pergeseran UTC).
+   */
+  function parseTanggalISO(str) {
+    const [y, m, d] = String(str).split('-').map(Number);
+    return new Date(y, m - 1, d);
+  }
+
+  function formatTanggalISO(date) {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, '0');
+    const d = String(date.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
+  function formatTanggalIndonesia(str) {
+    const bulan = [
+      'Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni',
+      'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'
+    ];
+    const dt = parseTanggalISO(str);
+    return `${dt.getDate()} ${bulan[dt.getMonth()]} ${dt.getFullYear()}`;
+  }
+
+  function formatRupiah(angka) {
+    const n = Math.max(0, Math.round(Number(angka) || 0));
+    return 'Rp' + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  }
+
+  /**
+   * AB1: Paket berdurasi N bulan (default 1 bulan).
+   * tanggalBerakhir = tanggalMulai + durasiBulan.
+   * Jika bulan tujuan tidak punya tanggal yang sama, pakai hari terakhir bulan itu.
+   */
+  function hitungTanggalBerakhir(tanggalMulaiISO, durasiBulan = 1) {
+    const mulai = parseTanggalISO(tanggalMulaiISO);
+    const hariAwal = mulai.getDate();
+    const targetBulan = mulai.getMonth() + durasiBulan;
+    const targetTahun = mulai.getFullYear() + Math.floor(targetBulan / 12);
+    const bulanNormal = ((targetBulan % 12) + 12) % 12;
+    const hariTerakhirBulanTarget = new Date(targetTahun, bulanNormal + 1, 0).getDate();
+    const hariFinal = Math.min(hariAwal, hariTerakhirBulanTarget);
+    return formatTanggalISO(new Date(targetTahun, bulanNormal, hariFinal));
+  }
+
+  /**
+   * AB2: Status Aktif bila hariIni <= tanggalBerakhir, selain itu Berakhir.
+   * Hitung sisa hari dan penanda "Segera berakhir" bila sisa hari <= 7.
+   */
+  function hitungStatusKeanggotaan(tanggalBerakhirISO, hariIniISO) {
+    const berakhir = parseTanggalISO(tanggalBerakhirISO);
+    const hariIni = parseTanggalISO(hariIniISO);
+    const selisihMs = berakhir.getTime() - hariIni.getTime();
+    const sisaHari = Math.round(selisihMs / (1000 * 60 * 60 * 24));
+
+    if (sisaHari >= 0) {
+      return {
+        status: 'Aktif',
+        kode: sisaHari <= 7 ? 'segera_berakhir' : 'aktif',
+        segeraBerakhir: sisaHari <= 7,
+        sisaHari: sisaHari
+      };
+    }
+    return {
+      status: 'Berakhir',
+      kode: 'berakhir',
+      segeraBerakhir: false,
+      sisaHari: sisaHari
+    };
+  }
+
+  /**
+   * AB4: Tanggal mulai perpanjangan.
+   * Bila masih aktif (hariIni <= tanggalBerakhirSebelumnya), mulai = tanggalBerakhirSebelumnya.
+   * Bila sudah berakhir, mulai = tanggalPerpanjanganISO (hari ini).
+   */
+  function hitungTanggalMulaiPerpanjangan(tanggalBerakhirSebelumnyaISO, tanggalPerpanjanganISO) {
+    if (!tanggalBerakhirSebelumnyaISO) return tanggalPerpanjanganISO;
+    const status = hitungStatusKeanggotaan(tanggalBerakhirSebelumnyaISO, tanggalPerpanjanganISO);
+    return status.status === 'Aktif' ? tanggalBerakhirSebelumnyaISO : tanggalPerpanjanganISO;
+  }
+
+  /**
+   * AB5: Promosi aktif memberi potongan pada paket keanggotaan (pendaftaran/perpanjangan).
+   * Pembayaran harian tidak mendapat potongan. Total bayar tidak boleh negatif.
+   */
+  function isPromosiAktif(promosi, hariIniISO) {
+    if (!promosi || promosi.status !== 'aktif') return false;
+    return hariIniISO >= promosi.tanggal_mulai && hariIniISO <= promosi.tanggal_selesai;
+  }
+
+  function hitungRincianPembayaran({ jenis, hargaDasar, promosi, hariIniISO }) {
+    const dasar = Math.max(0, Number(hargaDasar) || 0);
+    let potongan = 0;
+    if ((jenis === 'pendaftaran' || jenis === 'perpanjangan') && isPromosiAktif(promosi, hariIniISO)) {
+      potongan = Number(promosi.potongan) || 0;
+    }
+    const totalBayar = Math.max(0, dasar - potongan);
+    return {
+      harga_dasar: dasar,
+      total_potongan: Math.min(dasar, potongan),
+      total_bayar: totalBayar
+    };
+  }
+
+  /**
+   * AB6: Bentuk catatan pemasukan otomatis dari pembayaran.
+   */
+  function buatTransaksiOtomatisDariPembayaran(pembayaran, namaAnggota) {
+    const labelJenis = pembayaran.jenis === 'pendaftaran'
+      ? 'Pendaftaran'
+      : pembayaran.jenis === 'perpanjangan'
+        ? 'Perpanjangan'
+        : 'Bayar Harian';
+    return {
+      id_pembayaran: pembayaran.id_pembayaran,
+      id_pengguna: pembayaran.id_pengguna,
+      jenis: 'pemasukan',
+      kategori: labelJenis + ' Anggota',
+      jumlah: pembayaran.total_bayar,
+      keterangan: `${labelJenis} - ${namaAnggota} (${pembayaran.metode.toUpperCase()})`,
+      tanggal: pembayaran.waktu_bayar.slice(0, 10),
+      otomatis: true
+    };
+  }
+
+  /**
+   * Validasi nomor telepon Indonesia: wajib, hanya angka (boleh diawali +62 atau 0), panjang 9-15 digit.
+   */
+  function validasiNomorTelepon(raw) {
+    const bersih = String(raw || '').replace(/[\s-]/g, '');
+    if (!bersih) return { valid: false, pesan: 'Nomor telepon wajib diisi.' };
+    if (!/^(\+62|0)[0-9]{8,13}$/.test(bersih)) {
+      return { valid: false, pesan: 'Nomor telepon harus berupa angka diawali 0 atau +62 (9–14 digit).' };
+    }
+    return { valid: true, nilai: bersih };
+  }
+
+  return {
+    parseTanggalISO,
+    formatTanggalISO,
+    formatTanggalIndonesia,
+    formatRupiah,
+    hitungTanggalBerakhir,
+    hitungStatusKeanggotaan,
+    hitungTanggalMulaiPerpanjangan,
+    isPromosiAktif,
+    hitungRincianPembayaran,
+    buatTransaksiOtomatisDariPembayaran,
+    validasiNomorTelepon
+  };
+}));
+</script>
+  <script>/**
+ * Lapisan Data Tunggal — SIM Dewa Gym (data/store.js)
+ * Seluruh halaman membaca dan menulis data melalui fungsi di sini.
+ * Tanggal dummy dibuat relatif terhadap hari ini agar demo selalu hidup.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory(require('../logic/aturanBisnis.js'));
+  } else {
+    root.SIM_STORE = factory(root.SIM_ATURAN);
+  }
+}(typeof self !== 'undefined' ? self : this, function (Aturan) {
+  function tambahHari(isoDate, delta) {
+    const d = Aturan.parseTanggalISO(isoDate);
+    d.setDate(d.getDate() + delta);
+    return Aturan.formatTanggalISO(d);
+  }
+
+  const HARI_INI = Aturan.formatTanggalISO(new Date());
+
+  const state = {
+    pengaturan: {
+      harga_harian: 15000,
+      metode_transfer_aktif: true
+    },
+    pengguna: [
+      { id_pengguna: 'U01', nama: 'Budi (Petugas)', username: 'petugas', peran: 'petugas', status: 'aktif' },
+      { id_pengguna: 'U02', nama: 'Dewa (Pemilik)', username: 'pemilik', peran: 'pemilik', status: 'aktif' },
+      { id_pengguna: 'U03', nama: 'Sari (Petugas Sore)', username: 'sari', peran: 'petugas', status: 'aktif' }
+    ],
+    paket: [
+      { id_paket: 'PKT1', nama_paket: 'Paket Satu Bulan', durasi_bulan: 1, harga: 150000, status: 'aktif' }
+    ],
+    promosi: [
+      {
+        id_promosi: 'PRM1',
+        nama_promosi: 'Promo HUT Kemerdekaan RI',
+        tanggal_mulai: tambahHari(HARI_INI, -10),
+        tanggal_selesai: tambahHari(HARI_INI, 20),
+        potongan: 10000,
+        status: 'aktif'
+      },
+      {
+        id_promosi: 'PRM2',
+        nama_promosi: 'Promo Hari Sumpah Pemuda',
+        tanggal_mulai: '2026-10-25',
+        tanggal_selesai: '2026-10-31',
+        potongan: 10000,
+        status: 'nonaktif'
+      }
+    ],
+    peraturan: [
+      { id_peraturan: 'R01', isi: 'Dilarang memakai sandal di area gym; wajib sepatu olahraga tertutup.', status: 'aktif' },
+      { id_peraturan: 'R02', isi: 'Wajib membawa handuk kecil saat menggunakan bangku dan matras.', status: 'aktif' },
+      { id_peraturan: 'R03', isi: 'Kembalikan beban dan barbel ke rak semula setelah selesai digunakan.', status: 'aktif' }
+    ],
+    alat: [
+      {
+        id_alat: 'ALT1',
+        nama_alat: 'Leg Press',
+        otot_target: 'Paha & Glutes',
+        status: 'aktif',
+        cara_penggunaan: [
+          'Duduk dengan punggung menempel penuh pada bantalan sandaran.',
+          'Letakkan kedua kaki selebar bahu di pelat pijakan.',
+          'Lepaskan tuas pengaman, dorong pelat hingga lutut hampir lurus (jangan dikunci).',
+          'Turunkan beban perlahan hingga lutut membentuk sudut 90 derajat, lalu dorong kembali.'
+        ]
+      },
+      {
+        id_alat: 'ALT2',
+        nama_alat: 'Lat Pulldown',
+        otot_target: 'Punggung (Lats)',
+        status: 'aktif',
+        cara_penggunaan: [
+          'Atur bantalan paha agar posisi tubuh stabil saat menarik beban.',
+          'Pegang palang selebar bahu lebih sedikit dengan telapak tangan menghadap ke depan.',
+          'Tarik palang ke arah dada atas sambil membusungkan dada dan menarik bahu ke bawah.',
+          'Kembalikan palang ke atas secara terkontrol hingga lengan lurus.'
+        ]
+      },
+      {
+        id_alat: 'ALT3',
+        nama_alat: 'Chest Press',
+        otot_target: 'Dada & Trisep',
+        status: 'aktif',
+        cara_penggunaan: [
+          'Sesuaikan tinggi kursi agar pegangan sejajar dengan garis tengah dada.',
+          'Tempelkan punggung dan bahu pada sandaran dengan kaki menapak lantai.',
+          'Dorong pegangan ke depan hingga lengan hampir lurus tanpa mengunci siku.',
+          'Tarik kembali secara perlahan ke posisi awal.'
+        ]
+      },
+      {
+        id_alat: 'ALT4',
+        nama_alat: 'Shoulder Press',
+        otot_target: 'Bahu (Deltoid)',
+        status: 'aktif',
+        cara_penggunaan: [
+          'Atur tinggi kursi hingga pegangan sejajar dengan bahu atau telinga.',
+          'Dorong pegangan lurus ke atas hingga lengan terentang penuh.',
+          'Turunkan beban perlahan kembali ke posisi sejajar bahu.'
+        ]
+      },
+      {
+        id_alat: 'ALT5',
+        nama_alat: 'Treadmill',
+        otot_target: 'Kardio & Stamina',
+        status: 'aktif',
+        cara_penggunaan: [
+          'Berdiri di sisi samping sabuk sebelum menekan tombol Start.',
+          'Pasang klip pengaman pada baju, lalu mulai dengan kecepatan jalan santai.',
+          'Tingkatkan kecepatan atau tanjakan bertahap sesuai kemampuan.',
+          'Turunkan kecepatan perlahan untuk pendinginan sebelum menekan Stop.'
+        ]
+      }
+    ]
+  };
+
+  // Bangun 20 anggota fiktif dengan sebaran status aktif, segera berakhir (<=7 hari), dan berakhir
+  const anggotaSeed = [
+    { id: 'A01', nama: 'Anggota Contoh 1', tel: '0812-0000-1001', offsetMulai: -12, daftar: -45 },
+    { id: 'A02', nama: 'Anggota Contoh 2', tel: '0812-0000-1002', offsetMulai: -25, daftar: -25 },
+    { id: 'A03', nama: 'Anggota Contoh 3', tel: '0813-0000-1003', offsetMulai: -27, daftar: -60 },
+    { id: 'A04', nama: 'Anggota Contoh 4', tel: '0815-0000-1004', offsetMulai: -38, daftar: -70 },
+    { id: 'A05', nama: 'Anggota Contoh 5', tel: '0812-0000-1005', offsetMulai: -5, daftar: -5 },
+    { id: 'A06', nama: 'Anggota Contoh 6', tel: '0817-0000-1006', offsetMulai: -28, daftar: -90 },
+    { id: 'A07', nama: 'Anggota Contoh 7', tel: '0818-0000-1007', offsetMulai: -10, daftar: -40 },
+    { id: 'A08', nama: 'Anggota Contoh 8', tel: '0819-0000-1008', offsetMulai: -45, daftar: -75 },
+    { id: 'A09', nama: 'Anggota Contoh 9', tel: '0821-0000-1009', offsetMulai: -2, daftar: -2 },
+    { id: 'A10', nama: 'Anggota Contoh 10', tel: '0822-0000-1010', offsetMulai: -24, daftar: -54 },
+    { id: 'A11', nama: 'Anggota Contoh 11', tel: '0852-0000-1011', offsetMulai: -15, daftar: -15 },
+    { id: 'A12', nama: 'Anggota Contoh 12', tel: '0853-0000-1012', offsetMulai: -34, daftar: -64 },
+    { id: 'A13', nama: 'Anggota Contoh 13', tel: '0856-0000-1013', offsetMulai: -8, daftar: -38 },
+    { id: 'A14', nama: 'Anggota Contoh 14', tel: '0857-0000-1014', offsetMulai: -26, daftar: -56 },
+    { id: 'A15', nama: 'Anggota Contoh 15', tel: '0858-0000-1015', offsetMulai: -41, daftar: -71 },
+    { id: 'A16', nama: 'Anggota Contoh 16', tel: '0877-0000-1016', offsetMulai: -1, daftar: -1 },
+    { id: 'A17', nama: 'Anggota Contoh 17', tel: '0878-0000-1017', offsetMulai: -18, daftar: -48 },
+    { id: 'A18', nama: 'Anggota Contoh 18', tel: '0881-0000-1018', offsetMulai: -29, daftar: -59 },
+    { id: 'A19', nama: 'Anggota Contoh 19', tel: '0882-0000-1019', offsetMulai: -50, daftar: -80 },
+    { id: 'A20', nama: 'Anggota Contoh 20', tel: '0896-0000-1020', offsetMulai: -3, daftar: -3 }
+  ];
+
+  state.anggota = anggotaSeed.map((a) => ({
+    id_anggota: a.id,
+    nama: a.nama,
+    no_telepon: a.tel,
+    tanggal_daftar: tambahHari(HARI_INI, a.daftar)
+  }));
+
+  state.keanggotaan = anggotaSeed.map((a, idx) => {
+    const tMulai = tambahHari(HARI_INI, a.offsetMulai);
+    return {
+      id_keanggotaan: 'KEA' + String(idx + 1).padStart(3, '0'),
+      id_anggota: a.id,
+      id_paket: 'PKT1',
+      tanggal_mulai: tMulai,
+      tanggal_berakhir: Aturan.hitungTanggalBerakhir(tMulai, 1)
+    };
+  });
+
+  state.pembayaran = state.keanggotaan.map((k, idx) => {
+    const metode = idx % 3 === 0 ? 'qris' : 'tunai';
+    const pakaiPromo = idx % 4 === 0;
+    const potongan = pakaiPromo ? 10000 : 0;
+    return {
+      id_pembayaran: 'PAY' + String(idx + 1).padStart(3, '0'),
+      id_anggota: k.id_anggota,
+      id_keanggotaan: k.id_keanggotaan,
+      id_promosi: pakaiPromo ? 'PRM1' : null,
+      id_pengguna: 'U01',
+      jenis: idx % 2 === 0 ? 'pendaftaran' : 'perpanjangan',
+      metode: metode,
+      harga_dasar: 150000,
+      total_potongan: potongan,
+      total_bayar: 150000 - potongan,
+      waktu_bayar: k.tanggal_mulai + ' 09:15:00'
+    };
+  });
+
+  state.transaksi_keuangan = state.pembayaran.map((p, idx) => {
+    const ang = state.anggota.find((a) => a.id_anggota === p.id_anggota);
+    return Object.assign(
+      { id_transaksi: 'TRX' + String(idx + 1).padStart(3, '0') },
+      Aturan.buatTransaksiOtomatisDariPembayaran(p, ang ? ang.nama : 'Anggota')
+    );
+  });
+
+  // Tambahkan beberapa pengeluaran manual agar buku keuangan realistis
+  state.transaksi_keuangan.push(
+    {
+      id_transaksi: 'TRX101',
+      id_pembayaran: null,
+      id_pengguna: 'U02',
+      jenis: 'pengeluaran',
+      kategori: 'Listrik & Air',
+      jumlah: 650000,
+      keterangan: 'Tagihan listrik dan air gym bulan berjalan',
+      tanggal: tambahHari(HARI_INI, -4),
+      otomatis: false
+    },
+    {
+      id_transaksi: 'TRX102',
+      id_pembayaran: null,
+      id_pengguna: 'U02',
+      jenis: 'pengeluaran',
+      kategori: 'Perawatan Alat',
+      jumlah: 320000,
+      keterangan: 'Pelumas kabel Lat Pulldown & pembersih matras',
+      tanggal: tambahHari(HARI_INI, -2),
+      otomatis: false
+    }
+  );
+
+  state.kunjungan = [
+    { id_kunjungan: 'KNJ001', id_anggota: 'A01', id_pengguna: 'U01', waktu_datang: HARI_INI + ' 07:45:00', status_saat_datang: 'aktif' },
+    { id_kunjungan: 'KNJ002', id_anggota: 'A04', id_pengguna: 'U01', waktu_datang: HARI_INI + ' 08:10:00', status_saat_datang: 'bayar_harian' },
+    { id_kunjungan: 'KNJ003', id_anggota: 'A05', id_pengguna: 'U01', waktu_datang: HARI_INI + ' 08:30:00', status_saat_datang: 'aktif' }
+  ];
+
+  state.pelanggaran = [
+    {
+      id_pelanggaran: 'PLG001',
+      id_anggota: 'A04',
+      id_peraturan: 'R01',
+      id_pengguna: 'U01',
+      tanggal: tambahHari(HARI_INI, -3),
+      catatan: 'Masuk area beban memakai sandal jepit; sudah diingatkan lisan.'
+    }
+  ];
+
+  function getKeanggotaanTerbaru(idAnggota) {
+    const daftar = state.keanggotaan.filter((k) => k.id_anggota === idAnggota);
+    if (!daftar.length) return null;
+    return daftar.slice().sort((a, b) => b.tanggal_berakhir.localeCompare(a.tanggal_berakhir))[0];
+  }
+
+  function getAnggotaDenganStatus() {
+    return state.anggota.map((a) => {
+      const k = getKeanggotaanTerbaru(a.id_anggota);
+      const paket = k ? state.paket.find((p) => p.id_paket === k.id_paket) : null;
+      const st = k ? Aturan.hitungStatusKeanggotaan(k.tanggal_berakhir, HARI_INI) : { status: 'Berakhir', kode: 'berakhir', segeraBerakhir: false, sisaHari: -1 };
+      return Object.assign({}, a, {
+        keanggotaan_terbaru: k,
+        nama_paket: paket ? paket.nama_paket : '-',
+        status_hitung: st
+      });
+    });
+  }
+
+  return {
+    HARI_INI,
+    getState: () => state,
+    getPengaturan: () => state.pengaturan,
+    getPaket: () => state.paket,
+    getPromosi: () => state.promosi,
+    getPeraturan: () => state.peraturan,
+    getAlat: () => state.alat,
+    getAnggota: getAnggotaDenganStatus,
+    getPembayaran: () => state.pembayaran,
+    getTransaksiKeuangan: () => state.transaksi_keuangan,
+    getKunjungan: () => state.kunjungan,
+    getPelanggaran: () => state.pelanggaran
+  };
+}));
+</script>
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const byId = function (id) { return document.getElementById(id); };
+    const rulesList = byId('rules-list');
+    const ruleSelect = byId('viol-rule');
+    const memberSelect = byId('viol-anggota');
+    const history = byId('viol-history');
+    const alatGrid = byId('alat-grid');
+    const ruleForm = byId('rule-form');
+    const alatForm = byId('alat-form');
+    let activeRules = [];
+    let allRules = [];
+    let activeTools = [];
+    let allTools = [];
+    let members = [];
+    let violations = [];
+    let isOwner = false;
+
+    async function requestJSON(path, options) {
+      const response = await window.SIM_API.request(path, options);
+      const body = await response.json();
+      if (!response.ok) throw new Error(body.message || 'Permintaan gagal.');
+      return body;
+    }
+
+    function showFeedback(element, message, isError) {
+      element.textContent = message;
+      element.classList.toggle('hidden', !message);
+      element.classList.toggle('text-light-error', !!isError);
+      element.classList.toggle('text-status-active', !!message && !isError);
+    }
+
+    function addEmptyOption(select, label) {
+      select.replaceChildren();
+      const option = document.createElement('option');
+      option.value = '';
+      option.textContent = label;
+      option.disabled = true;
+      option.selected = true;
+      select.appendChild(option);
+    }
+
+    function renderRules() {
+      rulesList.replaceChildren();
+      const rules = isOwner ? allRules : activeRules;
+      if (!rules.length) {
+        const item = document.createElement('li');
+        item.textContent = 'Belum ada peraturan aktif.';
+        rulesList.appendChild(item);
+      }
+      rules.forEach(function (rule) {
+        const item = document.createElement('li');
+        item.className = 'p-gutter-sm rounded-md bg-light-surface-container-low';
+        const text = document.createElement('span');
+        text.textContent = rule.isi + (rule.status === 'nonaktif' ? ' (Nonaktif)' : '');
+        item.appendChild(text);
+        if (isOwner) {
+          const edit = document.createElement('button');
+          edit.type = 'button';
+          edit.className = 'ml-gutter-sm px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant text-label-md';
+          edit.textContent = 'Ubah';
+          edit.addEventListener('click', function () {
+            byId('rule-id').value = rule.id_peraturan;
+            byId('rule-text').value = rule.isi;
+            byId('rule-status').value = rule.status;
+            byId('rule-form-title').textContent = 'Ubah peraturan';
+            byId('rule-cancel').classList.remove('hidden');
+            ruleForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+          item.appendChild(edit);
+        }
+        rulesList.appendChild(item);
+      });
+
+      addEmptyOption(ruleSelect, 'Pilih peraturan');
+      activeRules.forEach(function (rule) {
+        const option = document.createElement('option');
+        option.value = rule.id_peraturan;
+        option.textContent = rule.isi;
+        ruleSelect.appendChild(option);
+      });
+    }
+
+    function renderMembers() {
+      addEmptyOption(memberSelect, 'Pilih anggota');
+      members.forEach(function (member) {
+        const option = document.createElement('option');
+        option.value = member.id_anggota;
+        option.textContent = member.nama + ' — ' + member.no_telepon;
+        memberSelect.appendChild(option);
+      });
+    }
+
+    function renderViolations() {
+      history.replaceChildren();
+      if (!violations.length) {
+        history.textContent = 'Belum ada riwayat pelanggaran.';
+        return;
+      }
+      violations.forEach(function (violation) {
+        const member = members.find(function (item) { return item.id_anggota === violation.id_anggota; });
+        const rule = allRules.concat(activeRules).find(function (item) {
+          return item.id_peraturan === violation.id_peraturan;
+        });
+        const row = document.createElement('p');
+        const date = String(violation.tanggal).slice(0, 10);
+        row.textContent = (member ? member.nama : 'Anggota #' + violation.id_anggota) +
+          ' — ' + (rule ? rule.isi : 'Peraturan #' + violation.id_peraturan) +
+          (violation.catatan ? ': ' + violation.catatan : '') + ' (' + date + ')';
+        history.appendChild(row);
+      });
+    }
+
+    function renderTools(query) {
+      alatGrid.replaceChildren();
+      const filtered = activeTools.filter(function (tool) {
+        return tool.nama_alat.toLowerCase().includes(query) || tool.otot_target.toLowerCase().includes(query);
+      });
+      if (!filtered.length) {
+        alatGrid.textContent = 'Tidak ada panduan alat yang cocok.';
+        return;
+      }
+      filtered.forEach(function (tool) {
+        const card = document.createElement('article');
+        card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-sm';
+        const heading = document.createElement('h3');
+        heading.className = 'font-headline text-title-lg text-light-on-surface';
+        heading.textContent = tool.nama_alat;
+        const target = document.createElement('span');
+        target.className = 'font-label text-label-md text-light-primary';
+        target.textContent = tool.otot_target;
+        const steps = document.createElement('ol');
+        steps.className = 'list-decimal list-inside text-body-md text-light-on-surface-variant flex flex-col gap-gutter-xs';
+        tool.cara_penggunaan.forEach(function (step) {
+          const item = document.createElement('li');
+          item.textContent = step;
+          steps.appendChild(item);
+        });
+        card.append(heading, target, steps);
+        alatGrid.appendChild(card);
+      });
+    }
+
+    function renderToolManager() {
+      const list = byId('alat-admin-list');
+      list.replaceChildren();
+      allTools.forEach(function (tool) {
+        const row = document.createElement('div');
+        row.className = 'flex flex-wrap items-center justify-between gap-gutter-sm rounded-md bg-light-surface-container-low p-gutter-sm';
+        const label = document.createElement('span');
+        label.textContent = tool.nama_alat + ' — ' + tool.otot_target + ' (' + tool.status + ')';
+        const edit = document.createElement('button');
+        edit.type = 'button';
+        edit.className = 'px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant text-label-md';
+        edit.textContent = 'Ubah';
+        edit.addEventListener('click', function () {
+          byId('alat-id').value = tool.id_alat;
+          byId('alat-name').value = tool.nama_alat;
+          byId('alat-target').value = tool.otot_target;
+          byId('alat-steps').value = tool.cara_penggunaan.join('\n');
+          byId('alat-status').value = tool.status;
+          byId('alat-form-title').textContent = 'Ubah panduan alat';
+          byId('alat-cancel').classList.remove('hidden');
+          alatForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+        row.append(label, edit);
+        list.appendChild(row);
+      });
+    }
+
+    async function reloadRuleData() {
+      activeRules = await requestJSON('/peraturan');
+      allRules = isOwner ? await requestJSON('/admin/peraturan') : activeRules;
+      renderRules();
+      renderViolations();
+    }
+
+    async function reloadToolData() {
+      activeTools = await requestJSON('/alat');
+      allTools = isOwner ? await requestJSON('/admin/alat') : activeTools;
+      renderTools(byId('alat-search').value.trim().toLowerCase());
+      if (isOwner) renderToolManager();
+    }
+
+    function resetRuleForm() {
+      ruleForm.reset();
+      byId('rule-id').value = '';
+      byId('rule-status').value = 'aktif';
+      byId('rule-form-title').textContent = 'Tambah peraturan';
+      byId('rule-cancel').classList.add('hidden');
+      showFeedback(byId('rule-feedback'), '', false);
+    }
+
+    function resetAlatForm() {
+      alatForm.reset();
+      byId('alat-id').value = '';
+      byId('alat-status').value = 'aktif';
+      byId('alat-form-title').textContent = 'Tambah panduan alat';
+      byId('alat-cancel').classList.add('hidden');
+      showFeedback(byId('alat-feedback'), '', false);
+    }
+
+    ruleForm.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      const id = byId('rule-id').value;
+      const payload = {
+        isi: byId('rule-text').value,
+        status: byId('rule-status').value
+      };
+      try {
+        await requestJSON(id ? '/peraturan/' + id : '/peraturan', {
+          method: id ? 'PUT' : 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        resetRuleForm();
+        await reloadRuleData();
+        showFeedback(byId('rule-feedback'), 'Peraturan berhasil disimpan.', false);
+      } catch (error) {
+        if (!error.authHandled) showFeedback(byId('rule-feedback'), error.message, true);
+      }
+    });
+
+    byId('rule-cancel').addEventListener('click', resetRuleForm);
+    byId('alat-cancel').addEventListener('click', resetAlatForm);
+
+    alatForm.addEventListener('submit', async function (event) {
+      event.preventDefault();
+      const id = byId('alat-id').value;
+      const payload = {
+        nama_alat: byId('alat-name').value,
+        otot_target: byId('alat-target').value,
+        cara_penggunaan: byId('alat-steps').value.split(/\r?\n/).map(function (step) { return step.trim(); }).filter(Boolean),
+        status: byId('alat-status').value
+      };
+      try {
+        await requestJSON(id ? '/alat/' + id : '/alat', {
+          method: id ? 'PUT' : 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        resetAlatForm();
+        await reloadToolData();
+        showFeedback(byId('alat-feedback'), 'Panduan alat berhasil disimpan.', false);
+      } catch (error) {
+        if (!error.authHandled) showFeedback(byId('alat-feedback'), error.message, true);
+      }
+    });
+
+    byId('viol-form').addEventListener('submit', async function (event) {
+      event.preventDefault();
+      const button = byId('viol-form').querySelector('button[type="submit"]');
+      button.disabled = true;
+      try {
+        await requestJSON('/pelanggaran', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            id_anggota: Number(memberSelect.value),
+            id_peraturan: Number(ruleSelect.value),
+            catatan: byId('viol-note').value.trim()
+          })
+        });
+        byId('viol-note').value = '';
+        violations = await requestJSON('/pelanggaran');
+        renderViolations();
+        showFeedback(byId('viol-feedback'), 'Pelanggaran berhasil dicatat.', false);
+      } catch (error) {
+        if (!error.authHandled) showFeedback(byId('viol-feedback'), error.message, true);
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    byId('alat-search').addEventListener('input', function (event) {
+      renderTools(event.target.value.trim().toLowerCase());
+    });
+
+    async function initialize() {
+      try {
+        const [rules, tools, memberList, violationList, session] = await Promise.all([
+          requestJSON('/peraturan'),
+          requestJSON('/alat'),
+          requestJSON('/anggota'),
+          requestJSON('/pelanggaran'),
+          requestJSON('/session')
+        ]);
+        activeRules = rules;
+        activeTools = tools;
+        members = memberList;
+        violations = violationList;
+        isOwner = session.user && session.user.peran === 'pemilik';
+        allRules = isOwner ? await requestJSON('/admin/peraturan') : activeRules;
+        allTools = isOwner ? await requestJSON('/admin/alat') : activeTools;
+        renderRules();
+        renderMembers();
+        renderViolations();
+        renderTools('');
+        if (isOwner) renderToolManager();
+        byId('rule-status').value = 'aktif';
+        byId('alat-status').value = 'aktif';
+      } catch (error) {
+        if (!error.authHandled) {
+          showFeedback(byId('viol-feedback'), 'Gagal memuat data Tahap 11: ' + error.message, true);
+        }
+      }
+    }
+
+    initialize();
+  });
+  </script>
+
+
+  <script src="../assets/js/auth.js" defer></script>
+</body></html>

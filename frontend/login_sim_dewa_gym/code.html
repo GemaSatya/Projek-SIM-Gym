@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login — SIM Dewa Gym</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              accent: "#EA580C",
+              "status-active": "#15803D",
+              "on-status-active": "#FFFFFF",
+              "status-active-container": "#DCFCE7",
+              "on-status-active-container": "#14532D",
+              "status-warning": "#92400E",
+              "on-status-warning": "#FFFFFF",
+              "status-warning-container": "#FEF3C7",
+              "on-status-warning-container": "#78350F",
+              "status-expired": "#B91C1C",
+              "on-status-expired": "#FFFFFF",
+              "status-expired-container": "#FEE2E2",
+              "on-status-expired-container": "#7F1D1D",
+              "light-primary": "#0037B0",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#1D4ED8",
+              "light-on-primary-container": "#CAD3FF",
+              "light-secondary": "#A73A00",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#FD651E",
+              "light-on-secondary-container": "#571A00",
+              "light-tertiary": "#7F2500",
+              "light-on-tertiary": "#FFFFFF",
+              "light-tertiary-container": "#A73400",
+              "light-on-tertiary-container": "#FFC9B7",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#F8F9FF",
+              "light-on-background": "#0B1C30",
+              "light-surface": "#F8F9FF",
+              "light-surface-dim": "#CBDBF5",
+              "light-surface-bright": "#F8F9FF",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#EFF4FF",
+              "light-surface-container": "#E5EEFF",
+              "light-surface-container-high": "#DCE9FF",
+              "light-surface-container-highest": "#D3E4FE",
+              "light-on-surface": "#0B1C30",
+              "light-surface-variant": "#E0E1F4",
+              "light-on-surface-variant": "#434655",
+              "light-outline": "#747686",
+              "light-outline-variant": "#C4C5D7",
+              "light-inverse-surface": "#213145",
+              "light-inverse-on-surface": "#EAF1FF",
+              "light-inverse-primary": "#B7C4FF",
+              "light-shadow": "#000000",
+              "light-scrim": "#000000",
+              "dark-primary": "#B7C4FF",
+              "dark-on-primary": "#002682",
+              "dark-primary-container": "#1D4ED8",
+              "dark-on-primary-container": "#CAD3FF",
+              "dark-secondary": "#FFB599",
+              "dark-on-secondary": "#5A1C00",
+              "dark-secondary-container": "#F66018",
+              "dark-on-secondary-container": "#320C00",
+              "dark-tertiary": "#FFB59C",
+              "dark-on-tertiary": "#5C1900",
+              "dark-tertiary-container": "#A73400",
+              "dark-on-tertiary-container": "#FFC9B7",
+              "dark-error": "#FFB4AB",
+              "dark-on-error": "#690005",
+              "dark-error-container": "#93000A",
+              "dark-on-error-container": "#FFDAD6",
+              "dark-background": "#031427",
+              "dark-on-background": "#D3E4FE",
+              "dark-surface": "#031427",
+              "dark-surface-dim": "#031427",
+              "dark-surface-bright": "#2A3A4F",
+              "dark-surface-container-lowest": "#000F21",
+              "dark-surface-container-low": "#0B1C30",
+              "dark-surface-container": "#102034",
+              "dark-surface-container-high": "#1B2B3F",
+              "dark-surface-container-highest": "#26364A",
+              "dark-on-surface": "#D3E4FE",
+              "dark-surface-variant": "#434655",
+              "dark-on-surface-variant": "#C4C5D7",
+              "dark-outline": "#8E90A0",
+              "dark-outline-variant": "#434655",
+              "dark-inverse-surface": "#D3E4FE",
+              "dark-inverse-on-surface": "#213145",
+              "dark-inverse-primary": "#2151DA",
+              "dark-shadow": "#000000",
+              "dark-scrim": "#000000",
+            },
+            borderRadius: {
+              sm: "6px",
+              DEFAULT: "10px",
+              md: "12px",
+              lg: "16px",
+              xl: "24px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "40px",
+              "page-margin": "24px",
+            },
+            fontFamily: {
+              display: ['"Sora"', "sans-serif"],
+              headline: ['"Sora"', "sans-serif"],
+              title: ['"Instrument Sans"', "sans-serif"],
+              body: ['"Instrument Sans"', "sans-serif"],
+              label: ['"Instrument Sans"', "sans-serif"],
+              mono: ['"Fira Code"', "monospace"],
+            },
+            fontSize: {
+              "display-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.5px",
+                  fontWeight: "700",
+                },
+              ],
+              "display-lg-mobile": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.25px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.25px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": [
+                "22px",
+                { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "title-lg": [
+                "18px",
+                { lineHeight: "24px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "title-md": [
+                "16px",
+                { lineHeight: "22px", letterSpacing: "0px", fontWeight: "600" },
+              ],
+              "body-lg": [
+                "16px",
+                { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" },
+              ],
+              "body-md": [
+                "14px",
+                { lineHeight: "20px", letterSpacing: "0px", fontWeight: "400" },
+              ],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.1px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.2px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "14px",
+                  letterSpacing: "0.3px",
+                  fontWeight: "500",
+                },
+              ],
+              "mono-md": [
+                "13px",
+                { lineHeight: "18px", letterSpacing: "0px", fontWeight: "500" },
+              ],
+            },
+            transitionDuration: {
+              "state-change": "120ms",
+              "surface-enter": "220ms",
+              "surface-exit": "150ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+              "surface-exit": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-exit": "cubic-bezier(0.3, 0, 1, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined")
+        module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-light-surface text-light-on-surface font-body min-h-[1024px]"
+    data-stitch-vh="min-h-[1024px]===min-h-screen"
+  >
+    <main
+      class="min-h-[1024px] flex flex-col items-center justify-center p-gutter-lg bg-light-surface"
+      data-stitch-vh="min-h-[1024px]===min-h-screen"
+    >
+      <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+        <!-- Brand Header -->
+        <div class="flex flex-col items-center text-center gap-gutter-sm">
+          <div
+            class="w-14 h-14 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm"
+          >
+            <span
+              class="material-symbols-outlined text-[28px]"
+              aria-hidden="true"
+              >fitness_center</span
+            >
+          </div>
+          <div>
+            <h1
+              data-design-text-token="headline-lg"
+              class="font-headline text-headline-lg text-light-on-surface"
+            >
+              DEWA GYM — SIM
+            </h1>
+            <p
+              data-design-text-token="body-md"
+              class="font-body text-body-md text-light-on-surface-variant"
+            >
+              Sistem Informasi Manajemen Keanggotaan &amp; Keuangan
+            </p>
+          </div>
+        </div>
+
+        <!-- Login Card -->
+        <article
+          data-component-id="card-elevated"
+          data-component-type="card"
+          data-component-variant="elevated"
+          class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl shadow-sm flex flex-col gap-gutter-lg"
+        >
+          <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+            <label
+              data-component-id="input-field-text"
+              data-component-type="input-field"
+              data-component-variant="text"
+              class="flex flex-col gap-gutter-xs"
+            >
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-light-on-surface"
+                >Username</span
+              >
+              <input
+                id="username"
+                type="text"
+                autocomplete="username"
+                placeholder="Masukkan username (petugas / pemilik)"
+                class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 outline-none"
+              />
+            </label>
+
+            <label
+              data-component-id="input-field-text"
+              data-component-type="input-field"
+              data-component-variant="password"
+              class="flex flex-col gap-gutter-xs"
+            >
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md text-light-on-surface"
+                >Kata Sandi</span
+              >
+              <div class="relative flex items-center">
+                <input
+                  id="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Masukkan kata sandi"
+                  class="w-full min-h-[44px] pl-gutter-md pr-11 py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 outline-none"
+                />
+                <button
+                  type="button"
+                  id="toggle-pw"
+                  aria-label="Tampilkan kata sandi"
+                  class="absolute right-2 w-9 h-9 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >visibility</span
+                  >
+                </button>
+              </div>
+            </label>
+
+            <p
+              id="login-error"
+              role="alert"
+              class="hidden text-label-md text-light-error bg-light-error-container px-gutter-md py-gutter-sm rounded-md"
+            ></p>
+
+            <button
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              type="submit"
+              class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary cursor-pointer"
+            >
+              <span
+                data-design-text-token="label-lg"
+                class="font-label text-label-lg"
+                >Masuk ke Sistem</span
+              >
+            </button>
+          </form>
+
+          <!-- Account Hint -->
+          <div
+            class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm"
+          >
+            <div class="flex items-center gap-gutter-xs text-light-primary">
+              <span
+                class="material-symbols-outlined text-[18px]"
+                aria-hidden="true"
+                >info</span
+              >
+              <span
+                data-design-text-token="label-md"
+                class="font-label text-label-md"
+                >Akun Sistem</span
+              >
+            </div>
+            <p class="text-body-sm text-light-on-surface-variant">
+              Gunakan username dan kata sandi yang terdaftar di sistem.
+            </p>
+          </div>
+        </article>
+
+        <!-- Public Guide Link -->
+        <div class="text-center">
+          <a
+            href="../panduan_publik_gym_tanpa_login/code.html"
+            class="inline-flex items-center gap-gutter-xs text-label-lg text-light-primary hover:underline"
+          >
+            <span
+              class="material-symbols-outlined text-[18px]"
+              aria-hidden="true"
+              >qr_code_2</span
+            >
+            <span data-design-text-token="label-lg"
+              >Buka Panduan Alat &amp; Peraturan Publik (Tanpa Login)</span
+            >
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        const form = document.getElementById("login-form");
+        const usernameEl = document.getElementById("username");
+        const passwordEl = document.getElementById("password");
+        const errEl = document.getElementById("login-error");
+        const togglePw = document.getElementById("toggle-pw");
+        const submitButton = form.querySelector('button[type="submit"]');
+        const submitLabel = submitButton.querySelector("span");
+
+        togglePw.addEventListener("click", function () {
+          const isPw = passwordEl.type === "password";
+          passwordEl.type = isPw ? "text" : "password";
+          togglePw.querySelector("span").textContent = isPw
+            ? "visibility_off"
+            : "visibility";
+        });
+
+        form.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          errEl.classList.add("hidden");
+          submitButton.disabled = true;
+          submitLabel.textContent = "Memeriksa...";
+
+          try {
+            const apiBase =
+              "http://" +
+              (window.location.hostname || "localhost") +
+              ":8080/api";
+            const response = await fetch(apiBase + "/login", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              credentials: "include",
+              body: JSON.stringify({
+                username: usernameEl.value.trim(),
+                password: passwordEl.value,
+              }),
+            });
+            let data = {};
+            try {
+              data = await response.json();
+            } catch (parseError) {
+              data = {};
+            }
+            if (!response.ok) {
+              throw new Error(
+                data.message || "Username atau kata sandi tidak valid.",
+              );
+            }
+            if (
+              !data.user ||
+              (data.user.peran !== "petugas" && data.user.peran !== "pemilik")
+            ) {
+              throw new Error("Respons login dari server tidak valid.");
+            }
+
+            window.location.href =
+              data.user.peran === "pemilik"
+                ? "../dasbor_laporan_pemilik/code.html"
+                : "../cek_status_anggota/code.html";
+          } catch (error) {
+            errEl.textContent =
+              error.message ||
+              "Tidak dapat menghubungi server. Pastikan backend sedang berjalan.";
+            errEl.classList.remove("hidden");
+            submitButton.disabled = false;
+            submitLabel.textContent = "Masuk ke Sistem";
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
